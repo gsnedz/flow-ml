@@ -1,4 +1,4 @@
-# A Guide to Accessing Slurm on the Campus Cluster for Research
+# So You Want to Access Slurm on the Campus Cluster for Research
 ### By Garrett Snedden, last updated August 2026
 
 ## Register for an account.
